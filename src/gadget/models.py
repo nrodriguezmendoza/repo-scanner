@@ -56,6 +56,19 @@ class Opportunity(BaseModel):
     )
 
 
+class RawCandidate(BaseModel):
+    """A chunk of text discovered in a repo, before any extraction.
+
+    One README, one issue, or one search hit becomes a candidate. ``prefilter``
+    decides which of these are worth sending to extraction.
+    """
+
+    source_repo: str = Field(description="owner/name")
+    url: str = Field(description="link back to the source (repo, issue, or file)")
+    text: str = Field(description="the discovered content to scan")
+    kind: str = Field(description="readme | issue | repo_search")
+
+
 class ScoredOpportunity(BaseModel):
     """An ``Opportunity`` after the Claude matching stage."""
 
