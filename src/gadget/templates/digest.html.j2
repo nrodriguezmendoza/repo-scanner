@@ -1,0 +1,29 @@
+<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:640px;margin:0 auto;color:#1a1a1a;line-height:1.4;">
+  <h1 style="font-size:20px;margin:0 0 2px 0;">{{ heading }}</h1>
+  <p style="color:#666;font-size:12px;margin:0 0 20px 0;">{{ meta_line }}</p>
+
+  {% if empty %}
+    <p style="font-size:15px;">No new opportunities matched your profile this run. The next check runs automatically &mdash; nothing to do.</p>
+  {% else %}
+    {% for group in groups %}
+      <h2 style="font-size:15px;margin:22px 0 10px 0;border-bottom:2px solid #eee;padding-bottom:4px;">
+        {{ group.label }} ({{ group.entries|length }})
+      </h2>
+      {% for item in group.entries %}
+        <div style="margin:0 0 16px 0;">
+          <div style="font-size:15px;font-weight:600;">
+            {% if item.link %}<a href="{{ item.link }}" style="color:#1a5fb4;text-decoration:none;">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}
+          </div>
+          <div style="font-size:12px;color:#555;margin:2px 0;">
+            Opened: {{ item.date_opened }} &nbsp;&middot;&nbsp; Deadline: {{ item.deadline }}
+          </div>
+          <div style="font-size:13px;color:#333;">{{ item.reason }}</div>
+          {% if item.link %}<div style="font-size:12px;margin-top:2px;"><a href="{{ item.link }}" style="color:#1a5fb4;">{{ item.link }}</a></div>{% endif %}
+        </div>
+      {% endfor %}
+    {% endfor %}
+  {% endif %}
+
+  <hr style="border:none;border-top:1px solid #eee;margin:24px 0 8px 0;">
+  <p style="color:#999;font-size:11px;">Sent by your repo-scanner opportunity bot.</p>
+</div>
