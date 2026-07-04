@@ -16,7 +16,12 @@ from pydantic import BaseModel
 from .models import Opportunity, OpportunityType
 
 HAIKU_MODEL = "claude-haiku-4-5"
+OPUS_MODEL = "claude-opus-4-8"
 MAX_EXTRACT_CHARS = 6000  # cap input tokens per snippet
+
+
+def _clamp01(x: float) -> float:
+    return max(0.0, min(1.0, float(x)))
 
 _EXTRACT_SYSTEM = """You extract concrete opportunities (jobs, internships, \
 fellowships, scholarships, hackathons, conferences, or women-in-tech programs) \
@@ -44,6 +49,59 @@ class _ExtractedOpp(BaseModel):
 
 class _Extraction(BaseModel):
     opportunities: list[_ExtractedOpp]
+
+
+_PRESCORE_INSTRUCTIONS = """You are quickly screening opportunities for relevance \
+to the person described below. Output a relevance score from 0.0 (irrelevant) to \
+1.0 (clearly relevant), plus a one-line reason. Be generous at this stage — this \
+is a cheap first pass, and a more careful judge runs afterward."""
+
+_MATCH_INSTRUCTIONS = """You are carefully judging whether a specific opportunity \
+is a good match for the person described below.
+
+Consider their field weighting, what they want prioritized, and especially their \
+eligibility notes (including internship timing). Output:
+- `score`: 0.0-1.0 overall match quality for THIS person.
+- `eligible`: true only if the person plausibly qualifies (respect the eligibility \
+notes — e.g. do not mark a seniors-only or wrong-cycle internship eligible).
+- `reason`: one concise sentence a busy student can skim, saying why it fits (or not)."""
+
+
+class _PreScore(BaseModel):
+    relevance: float
+    reason: str = ""
+
+
+class _Match(BaseModel):
+    score: float
+    eligible: bool
+    reason: str
+
+
+def _opp_to_text(opp: Opportunity) -> str:
+    parts = [
+        f"Title: {opp.title}",
+        f"Type: {opp.type.value}",
+        f"Date opened: {opp.date_opened or 'not stated'}",
+        f"Deadline: {opp.deadline or 'not stated'}",
+        f"Link: {opp.link or 'none'}",
+        f"Source repo: {opp.source_repo or 'unknown'}",
+    ]
+    if opp.raw_text:
+        parts.append(f"Context: {opp.raw_text[:800]}")
+    return "\n".join(parts)
+
+
+def _profile_system(instructions: str, profile_text: str) -> list[dict]:
+    """System block carrying the profile, marked cacheable so it's reused across
+    the many scoring calls in a single run (prompt caching)."""
+    return [
+        {
+            "type": "text",
+            "text": f"{instructions}\n\nPERSON PROFILE:\n{profile_text}",
+            "cache_control": {"type": "ephemeral"},
+        }
+    ]
 
 
 class ClaudeClient:
@@ -88,3 +146,30 @@ class ClaudeClient:
                 )
             )
         return out
+
+    def prescore(self, profile_text: str, opp: Opportunity) -> float:
+        """Cheap Haiku relevance pass; returns a clamped 0-1 score."""
+        resp = self._client.messages.parse(
+            model=HAIKU_MODEL,
+            max_tokens=256,
+            system=_profile_system(_PRESCORE_INSTRUCTIONS, profile_text),
+            messages=[{"role": "user", "content": _opp_to_text(opp)}],
+            output_format=_PreScore,
+        )
+        parsed = resp.parsed_output
+        return _clamp01(parsed.relevance) if parsed else 0.0
+
+    def match(self, profile_text: str, opp: Opportunity) -> tuple[float, str, bool]:
+        """Careful Opus judgment; returns (score 0-1, reason, eligible)."""
+        resp = self._client.messages.parse(
+            model=OPUS_MODEL,
+            max_tokens=1024,
+            thinking={"type": "adaptive"},
+            system=_profile_system(_MATCH_INSTRUCTIONS, profile_text),
+            messages=[{"role": "user", "content": _opp_to_text(opp)}],
+            output_format=_Match,
+        )
+        parsed = resp.parsed_output
+        if parsed is None:
+            return 0.0, "no judgment returned", False
+        return _clamp01(parsed.score), parsed.reason, bool(parsed.eligible)
