@@ -16,6 +16,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from .calendar_link import calendar_link
 from .models import OpportunityType, ScoredOpportunity
 from .settings import Settings
 
@@ -69,6 +70,8 @@ def _grouped(scored: list[ScoredOpportunity]) -> list[dict]:
                 "date_opened": opp.date_opened or NOT_SPECIFIED,
                 "deadline": opp.deadline or NOT_SPECIFIED,
                 "reason": s.reason,
+                # Present only when the deadline resolves to a concrete date.
+                "calendar_url": calendar_link(opp.title, opp.deadline, opp.link),
             }
         )
     return [

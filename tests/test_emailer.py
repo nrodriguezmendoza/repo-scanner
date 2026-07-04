@@ -79,11 +79,25 @@ def test_render_empty_digest_is_heartbeat():
     assert "No new opportunities" in r.text
 
 
-def test_render_item_without_link_omits_anchor():
-    scored = [_scored("Linkless", "other", link=None)]
+def test_render_item_without_link_or_date_omits_all_anchors():
+    # No opportunity link and no firm deadline -> no anchors at all.
+    scored = [_scored("Linkless", "other", link=None, deadline=None)]
     r = render_digest(scored, run_label="x", sources_checked=1, candidates=1)
     assert "Linkless" in r.html
-    assert "href=" not in r.html  # no anchor when there's no link
+    assert "href=" not in r.html
+
+
+def test_render_shows_calendar_button_for_firm_deadline():
+    scored = [_scored("Has Deadline", "internship", deadline="2027-03-01")]
+    r = render_digest(scored, run_label="x", sources_checked=1, candidates=1)
+    assert "calendar.google.com/calendar/render" in r.html
+    assert "20270301%2F20270302" in r.html or "20270301/20270302" in r.html
+
+
+def test_render_omits_calendar_button_for_rolling_deadline():
+    scored = [_scored("Rolling One", "internship", deadline="Rolling")]
+    r = render_digest(scored, run_label="x", sources_checked=1, candidates=1)
+    assert "calendar.google.com" not in r.html
 
 
 # --------------------------------------------------------------------------- #
