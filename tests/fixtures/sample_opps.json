@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Rewriting the Code Fellowship",
+    "type": "women_in_tech",
+    "link": "https://rewritingthecode.org/apply",
+    "deadline": "2027-03-01"
+  },
+  {
+    "name": "CodeDay Hackathon",
+    "url": "https://codeday.org",
+    "date_opened": "2026-11-01"
+  },
+  {
+    "notes": "no title here, should be skipped"
+  }
+]
