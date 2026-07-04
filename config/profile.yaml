@@ -1,0 +1,46 @@
+# Rich, natural-language profile. Claude reads this to decide whether an
+# opportunity is a good match. Edit freely — it's plain prose the model reasons
+# over, not a rigid schema. The `summary` and `eligibility_notes` do the heavy
+# lifting; `weighting` and `prioritize` nudge ranking.
+
+summary: |
+  Rising sophomore (2nd-year undergraduate) in Computer Science at Rice University.
+  Based in the United States. Open to opportunities anywhere for fellowships,
+  conferences, scholarships, and hackathons (many are virtual or travel-funded),
+  but jobs/internships should generally be US-based or remote-US.
+
+weighting:
+  # Rank matches in these areas higher.
+  high:
+    - Women in Tech / DEI programs and communities
+    - Software Engineering (SWE) internships and roles
+  # Still relevant, but weighted lower than the above.
+  lower:
+    - Data Science
+    - AI / ML
+
+prioritize:
+  - Sophomore-eligible internships (explicitly early-career, 1st/2nd-year, or "underclassmen")
+  - Scholarships and early-career fellowships
+  - Hackathons (in-person or virtual)
+  - Women-in-tech programs (e.g. Grace Hopper Celebration, Rewriting the Code,
+    Google STEP-style early-career programs)
+
+eligibility_notes: |
+  I am only a rising sophomore. Skip roles restricted to seniors, new grads only,
+  or graduate/PhD students UNLESS they explicitly welcome underclassmen or
+  first/second-year students. Strongly prefer programs that name sophomores,
+  freshmen, "early career", or "underclassmen" as eligible. Full-time senior
+  SWE roles, staff/principal roles, and PhD research fellowships are NOT a fit.
+
+  TIMING FOR INTERNSHIPS: My next internship cycle is Summer 2027. Prioritize
+  Summer 2027 internships. A Summer 2026 internship is too soon (that cycle is
+  effectively over for me), so deprioritize internships explicitly tied to
+  Summer 2026 unless they also mention 2027. This timing rule applies ONLY to
+  internships — fellowships, hackathons, conferences, and scholarships are not
+  year-locked, so 2026 or 2027 dates are both fine for those.
+
+nice_to_have:
+  - Mentorship components
+  - Cohort / community-based programs
+  - Programs with a clear application deadline (so I can plan around it)

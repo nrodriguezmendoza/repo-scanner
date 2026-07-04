@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-scanner-gadget"
+version = "0.1.0"
+description = "Scans GitHub repos for job/fellowship/conference/tech opportunities and emails a twice-daily digest matched to a profile."
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic",
+    "httpx",
+    "pydantic>=2",
+    "PyYAML",
+    "Jinja2",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+gadget = "gadget.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gadget = ["templates/*.j2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]

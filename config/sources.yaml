@@ -1,0 +1,55 @@
+# Where the bot looks, and the knobs that control the funnel.
+# Everything here is non-secret and safe to commit.
+
+thresholds:
+  prescore_min: 0.5   # Haiku 0-1 relevance gate: keep candidates >= this for Opus
+  match_min: 0.7      # Opus 0-1 final score gate: include in digest if >= this AND eligible
+
+# Send a short "no new matches" heartbeat email even on empty days, so a silent
+# failure is distinguishable from a genuinely quiet day.
+send_on_empty: true
+
+# Curated repositories to always scan (owner/name). These are read in full
+# (README + issues) regardless of search results.
+seed_repos:
+  - Jose-Gael-Cruz-Lopez/underclassmen-opportunities
+  - Jose-Gael-Cruz-Lopez/hackhq
+  - Jose-Gael-Cruz-Lopez/BadgeUp
+  - sndsh404/summer-2027-internships
+
+# GitHub Search API queries used to auto-discover more sources. Keep these
+# targeted — the Search API caps at 1000 results per query. Add/remove freely.
+# NOTE ON YEARS: internships should target the Summer 2027 cycle (the next one
+# for a rising sophomore). Fellowships, hackathons, and scholarships are not
+# year-locked — 2026 or 2027 are both fine for those.
+search_queries:
+  - "summer 2027 internship in:readme"
+  - "underclassmen internship in:readme"
+  - "sophomore internship in:readme"
+  - "women in tech fellowship in:readme"
+  - "rewriting the code in:readme"
+  - topic:hackathon
+  - topic:internships
+
+# Pure-Python keyword gate applied BEFORE any Claude call. A candidate snippet
+# must contain at least one of these (case-insensitive) to proceed. This is the
+# main cost control — it drops hundreds of irrelevant snippets for free.
+keyword_prefilter:
+  - internship
+  - fellowship
+  - scholarship
+  - hackathon
+  - grace hopper
+  - rewriting the code
+  - women in tech
+  - underclassmen
+  - sophomore
+  - early career
+  - new grad
+  - "step intern"
+  - swe
+
+# Bound how much we pull per run (keeps us well under rate limits and cost).
+limits:
+  max_search_pages_per_query: 3   # 100 results/page => up to 300 per query
+  max_candidates: 300
