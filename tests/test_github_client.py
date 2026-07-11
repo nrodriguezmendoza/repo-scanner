@@ -294,6 +294,15 @@ def test_get_readme_error_raises():
         client.get_readme("owner/repo")
 
 
+def test_list_open_issues_non_list_body_returns_empty():
+    # A moved/renamed repo or error can yield a JSON object, not a list.
+    def handler(request):
+        return httpx.Response(200, json={"message": "Moved", "url": "..."})
+
+    client, _ = make_client(handler)
+    assert client.list_open_issues("owner/repo") == []
+
+
 def test_list_open_issues_filters_prs_and_caps():
     def handler(request):
         return httpx.Response(

@@ -59,6 +59,12 @@ def test_extract_url_none():
     assert _extract_url("no link here") is None
 
 
+def test_extract_url_stops_at_html_markup():
+    # A URL embedded in an HTML badge must not swallow the trailing markup.
+    cell = '<a href="https://x.co/apply"><img src="badge.png"></a>'
+    assert _extract_url(cell) == "https://x.co/apply"
+
+
 # --------------------------------------------------------------------------- #
 # parse_markdown_tables
 # --------------------------------------------------------------------------- #

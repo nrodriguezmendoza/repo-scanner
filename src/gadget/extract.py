@@ -22,7 +22,9 @@ from .models import Opportunity, OpportunityType, RawCandidate
 HaikuExtractor = Callable[[str, str | None, str | None], list[Opportunity]]
 
 _MD_LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)\s]+)[^)]*\)")
-_URL_RE = re.compile(r"https?://[^\s|)\]]+")
+# Stop at whitespace, table pipes, closing brackets, and HTML/quote delimiters
+# so a URL embedded in `<a href="URL"><img ...>` doesn't swallow trailing markup.
+_URL_RE = re.compile(r"""https?://[^\s|)\]"'<>]+""")
 _SEP_CELL_RE = re.compile(r"^:?-+:?$")
 
 # Header aliases (lowercased) -> logical field.

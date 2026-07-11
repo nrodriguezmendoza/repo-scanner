@@ -47,7 +47,10 @@ class GitHubClient:
         }
         if token:
             headers["Authorization"] = f"Bearer {token}"
-        self._client = client or httpx.Client(headers=headers, timeout=30.0)
+        # follow_redirects handles renamed repos (GitHub answers 301 for those).
+        self._client = client or httpx.Client(
+            headers=headers, timeout=30.0, follow_redirects=True
+        )
         # If an external client was injected, make sure our headers are present.
         if client is not None:
             self._client.headers.update(headers)
@@ -164,7 +167,12 @@ class GitHubClient:
             f"/repos/{repo}/issues",
             params={"state": "open", "per_page": min(max_issues, 100)},
         )
-        issues = [it for it in resp.json() if "pull_request" not in it]
+        data = resp.json()
+        if not isinstance(data, list):  # error/redirect body -> no issues
+            return []
+        issues = [
+            it for it in data if isinstance(it, dict) and "pull_request" not in it
+        ]
         return issues[:max_issues]
 
     def close(self) -> None:
