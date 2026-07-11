@@ -53,3 +53,7 @@ keyword_prefilter:
 limits:
   max_search_pages_per_query: 3   # 100 results/page => up to 300 per query
   max_candidates: 300
+  # Cost ceiling: at most this many expensive Opus match calls per run. Extra new
+  # opportunities are deferred to the next run (not dropped). ~$0.01-0.02 per call,
+  # so 60 => roughly $1/run worst case. Lower this to tighten the cap.
+  max_scored_per_run: 60

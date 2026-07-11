@@ -13,13 +13,22 @@ Missing fields are left as ``None`` and never guessed.
 from __future__ import annotations
 
 import json
+import logging
 import re
 from collections.abc import Callable
 
 from .models import Opportunity, OpportunityType, RawCandidate
 
+log = logging.getLogger(__name__)
+
 # A callable that extracts opportunities from free text (implemented by ClaudeClient).
 HaikuExtractor = Callable[[str, str | None, str | None], list[Opportunity]]
+
+# Long-README fallback: split into small chunks so a Haiku call never runs out of
+# output room mid-JSON, and cap the chunk count so one huge file can't fan out
+# into unbounded calls.
+FALLBACK_CHUNK_CHARS = 2500
+MAX_FALLBACK_CHUNKS = 8
 
 _MD_LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)\s]+)[^)]*\)")
 # Stop at whitespace, table pipes, closing brackets, and HTML/quote delimiters
@@ -192,13 +201,65 @@ def structural_parse(candidate: RawCandidate) -> list[Opportunity]:
     ]
 
 
+def _chunk_text(text: str, size: int) -> list[str]:
+    """Split text into <=size chunks on line boundaries (never mid-line)."""
+    chunks: list[str] = []
+    current = ""
+    for line in text.splitlines(keepends=True):
+        if current and len(current) + len(line) > size:
+            chunks.append(current)
+            current = line
+        else:
+            current += line
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+def _dedup(opps: list[Opportunity]) -> list[Opportunity]:
+    """Drop duplicates (same normalized title + link) from combined chunk results."""
+    seen: set[tuple[str, str | None]] = set()
+    out: list[Opportunity] = []
+    for opp in opps:
+        key = (opp.title.strip().lower(), opp.link)
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(opp)
+    return out
+
+
 def extract(
     candidate: RawCandidate, haiku_extractor: HaikuExtractor | None = None
 ) -> list[Opportunity]:
-    """Structural parse first; fall back to the Haiku extractor for messy text."""
+    """Structural parse first; fall back to the Haiku extractor for messy text.
+
+    Short candidates (issues, small READMEs) go through in one Haiku call. Long
+    READMEs that structural parsing couldn't handle are chunked so no single call
+    truncates, with a hard cap on chunk count.
+    """
     opps = structural_parse(candidate)
     if opps:
         return opps
-    if haiku_extractor is not None and candidate.kind != "repo_search":
-        return haiku_extractor(candidate.text, candidate.source_repo, candidate.url)
-    return []
+    if haiku_extractor is None or candidate.kind == "repo_search":
+        return []
+
+    text = candidate.text
+    if len(text) <= FALLBACK_CHUNK_CHARS:
+        return haiku_extractor(text, candidate.source_repo, candidate.url)
+
+    chunks = _chunk_text(text, FALLBACK_CHUNK_CHARS)
+    if len(chunks) > MAX_FALLBACK_CHUNKS:
+        log.warning(
+            "%s: %d chunks exceed cap %d; extracting first %d only (tail skipped)",
+            candidate.source_repo,
+            len(chunks),
+            MAX_FALLBACK_CHUNKS,
+            MAX_FALLBACK_CHUNKS,
+        )
+        chunks = chunks[:MAX_FALLBACK_CHUNKS]
+
+    results: list[Opportunity] = []
+    for chunk in chunks:
+        results.extend(haiku_extractor(chunk, candidate.source_repo, candidate.url))
+    return _dedup(results)

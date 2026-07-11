@@ -72,7 +72,10 @@ def run_pipeline(
     haiku = claude.extract_opportunities if claude is not None else None
     opportunities = []
     for cand in candidates:
-        opportunities.extend(extract(cand, haiku_extractor=haiku))
+        try:
+            opportunities.extend(extract(cand, haiku_extractor=haiku))
+        except Exception:  # noqa: BLE001 - one bad candidate must not kill the run
+            log.exception("extraction crashed for %s (skipping)", cand.source_repo)
 
     # 4. dedup against persisted state
     seen = load_seen(state_file)
@@ -86,8 +89,17 @@ def run_pipeline(
             )
             for o in new_opps
         ]
+        processed = new_opps
     else:
-        scored = score_opportunities(new_opps, profile, claude, sources.thresholds)
+        outcome = score_opportunities(
+            new_opps,
+            profile,
+            claude,
+            sources.thresholds,
+            max_matches=sources.limits.max_scored_per_run,
+        )
+        scored = outcome.matched
+        processed = outcome.processed  # only judged opps get marked seen
 
     # 6. render
     sources_checked = len(sources.seed_repos) + len(sources.search_queries)
@@ -116,11 +128,12 @@ def run_pipeline(
         send(settings, rendered)
         sent = True
 
-    # Persist only on a real, Claude-backed run: mark every scored (i.e. fully
-    # processed) opportunity as seen so it is neither re-emailed nor re-scored.
+    # Persist only on a real, Claude-backed run: mark every *processed* opportunity
+    # as seen (so it is neither re-emailed nor re-scored). Deferred opportunities
+    # (beyond the per-run cap) are intentionally left unseen for the next run.
     state_written = False
     if claude is not None:
-        mark_seen(seen, new_opps, today=now.date())
+        mark_seen(seen, processed, today=now.date())
         seen = prune(seen, today=now.date())
         save_seen(state_file, seen)
         state_written = True

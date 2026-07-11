@@ -124,6 +124,9 @@ class Thresholds(BaseModel):
 class Limits(BaseModel):
     max_search_pages_per_query: int = 3
     max_candidates: int = 300
+    # Hard ceiling on expensive Opus match calls per run (cost cap). Extra new
+    # opportunities beyond this are deferred to the next run, not dropped.
+    max_scored_per_run: int = 60
 
 
 class SourcesConfig(BaseModel):

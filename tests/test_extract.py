@@ -241,3 +241,71 @@ def test_extract_never_calls_haiku_for_repo_search():
 
 def test_extract_no_extractor_returns_empty_when_no_structural():
     assert extract(_cand("prose only", kind="issue")) == []
+
+
+# --------------------------------------------------------------------------- #
+# long-README chunking
+# --------------------------------------------------------------------------- #
+
+
+def test_chunk_text_splits_on_line_boundaries():
+    from gadget.extract import _chunk_text
+
+    text = "".join(f"line {i}\n" for i in range(100))  # ~900 chars
+    chunks = _chunk_text(text, 100)
+    assert len(chunks) > 1
+    assert all(len(c) <= 100 + len("line 99\n") for c in chunks)  # never far over
+    assert "".join(chunks) == text  # lossless
+    assert all(c.endswith("\n") for c in chunks)  # split only at newlines
+
+
+def test_dedup_collapses_same_title_and_link():
+    from gadget.extract import _dedup
+    from gadget.models import Opportunity
+
+    a = Opportunity(title="Fellowship", link="https://x.co")
+    b = Opportunity(title="fellowship  ", link="https://x.co")  # same after normalize
+    c = Opportunity(title="Fellowship", link="https://y.co")  # different link
+    out = _dedup([a, b, c])
+    assert len(out) == 2
+
+
+def test_extract_chunks_long_readme_and_combines():
+    calls = []
+
+    def fake_haiku(text, repo, url):
+        calls.append(text)
+        # one unique opportunity per chunk
+        from gadget.models import Opportunity
+
+        return [Opportunity(title=f"opp-{len(calls)}", link=f"https://x.co/{len(calls)}")]
+
+    long_text = "".join(f"opportunity line {i}\n" for i in range(1000))  # well over 2500
+    opps = extract(_cand(long_text, kind="readme"), haiku_extractor=fake_haiku)
+    assert len(calls) > 1  # it chunked
+    assert len(opps) == len(calls)  # combined all chunk results
+
+
+def test_extract_caps_chunk_count():
+    from gadget import extract as extract_mod
+
+    calls = []
+
+    def fake_haiku(text, repo, url):
+        calls.append(text)
+        return []
+
+    # Build text guaranteed to exceed the chunk cap.
+    huge = "x" * (extract_mod.FALLBACK_CHUNK_CHARS * (extract_mod.MAX_FALLBACK_CHUNKS + 5))
+    huge = "\n".join(huge[i : i + 50] for i in range(0, len(huge), 50))
+    extract(_cand(huge, kind="readme"), haiku_extractor=fake_haiku)
+    assert len(calls) == extract_mod.MAX_FALLBACK_CHUNKS  # capped
+
+
+def test_extract_short_readme_single_call():
+    calls = []
+    extract(
+        _cand("short readme, no table", kind="readme"),
+        haiku_extractor=lambda t, r, u: calls.append(t) or [],
+    )
+    assert len(calls) == 1  # under the chunk threshold -> one call

@@ -10,14 +10,23 @@ network or an API key.
 
 from __future__ import annotations
 
+import logging
+
 import anthropic
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 from .models import Opportunity, OpportunityType
 
+log = logging.getLogger(__name__)
+
 HAIKU_MODEL = "claude-haiku-4-5"
 OPUS_MODEL = "claude-opus-4-8"
-MAX_EXTRACT_CHARS = 6000  # cap input tokens per snippet
+MAX_EXTRACT_CHARS = 6000  # cap input chars per snippet
+MAX_EXTRACT_TOKENS = 2048  # output budget; chunking keeps each call well under this
+
+# Errors from a single Claude call that should be logged and skipped rather than
+# crashing the whole (unattended) run: API failures and truncated/invalid output.
+_RECOVERABLE = (anthropic.APIError, ValidationError, ValueError)
 
 
 def _clamp01(x: float) -> float:
@@ -120,13 +129,17 @@ class ClaudeClient:
         snippet = (text or "").strip()
         if not snippet:
             return []
-        resp = self._client.messages.parse(
-            model=HAIKU_MODEL,
-            max_tokens=1024,
-            system=_EXTRACT_SYSTEM,
-            messages=[{"role": "user", "content": snippet[:MAX_EXTRACT_CHARS]}],
-            output_format=_Extraction,
-        )
+        try:
+            resp = self._client.messages.parse(
+                model=HAIKU_MODEL,
+                max_tokens=MAX_EXTRACT_TOKENS,
+                system=_EXTRACT_SYSTEM,
+                messages=[{"role": "user", "content": snippet[:MAX_EXTRACT_CHARS]}],
+                output_format=_Extraction,
+            )
+        except _RECOVERABLE as exc:
+            log.warning("extraction failed for %s (skipping): %s", source_repo, exc)
+            return []
         parsed = resp.parsed_output
         if parsed is None:
             return []
@@ -148,27 +161,35 @@ class ClaudeClient:
         return out
 
     def prescore(self, profile_text: str, opp: Opportunity) -> float:
-        """Cheap Haiku relevance pass; returns a clamped 0-1 score."""
-        resp = self._client.messages.parse(
-            model=HAIKU_MODEL,
-            max_tokens=256,
-            system=_profile_system(_PRESCORE_INSTRUCTIONS, profile_text),
-            messages=[{"role": "user", "content": _opp_to_text(opp)}],
-            output_format=_PreScore,
-        )
+        """Cheap Haiku relevance pass; returns a clamped 0-1 score (0.0 on error)."""
+        try:
+            resp = self._client.messages.parse(
+                model=HAIKU_MODEL,
+                max_tokens=256,
+                system=_profile_system(_PRESCORE_INSTRUCTIONS, profile_text),
+                messages=[{"role": "user", "content": _opp_to_text(opp)}],
+                output_format=_PreScore,
+            )
+        except _RECOVERABLE as exc:
+            log.warning("prescore failed for %r (skipping): %s", opp.title, exc)
+            return 0.0
         parsed = resp.parsed_output
         return _clamp01(parsed.relevance) if parsed else 0.0
 
     def match(self, profile_text: str, opp: Opportunity) -> tuple[float, str, bool]:
         """Careful Opus judgment; returns (score 0-1, reason, eligible)."""
-        resp = self._client.messages.parse(
-            model=OPUS_MODEL,
-            max_tokens=1024,
-            thinking={"type": "adaptive"},
-            system=_profile_system(_MATCH_INSTRUCTIONS, profile_text),
-            messages=[{"role": "user", "content": _opp_to_text(opp)}],
-            output_format=_Match,
-        )
+        try:
+            resp = self._client.messages.parse(
+                model=OPUS_MODEL,
+                max_tokens=1024,
+                thinking={"type": "adaptive"},
+                system=_profile_system(_MATCH_INSTRUCTIONS, profile_text),
+                messages=[{"role": "user", "content": _opp_to_text(opp)}],
+                output_format=_Match,
+            )
+        except _RECOVERABLE as exc:
+            log.warning("match failed for %r (skipping): %s", opp.title, exc)
+            return 0.0, "scoring error", False
         parsed = resp.parsed_output
         if parsed is None:
             return 0.0, "no judgment returned", False
