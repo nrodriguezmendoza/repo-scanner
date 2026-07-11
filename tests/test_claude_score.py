@@ -73,7 +73,7 @@ def test_prescore_none_parsed_returns_zero():
 # --------------------------------------------------------------------------- #
 
 
-def test_match_returns_tuple_and_uses_opus_with_thinking():
+def test_match_returns_tuple_and_uses_opus_without_thinking():
     client, fake = _client(
         match_out=_Match(score=0.9, eligible=True, reason="strong fit")
     )
@@ -81,7 +81,8 @@ def test_match_returns_tuple_and_uses_opus_with_thinking():
     assert (score, reason, eligible) == (0.9, "strong fit", True)
     call = fake.messages.calls[0]
     assert call["model"] == "claude-opus-4-8"
-    assert call["thinking"] == {"type": "adaptive"}
+    # adaptive thinking was dropped for speed/cost — it must not be sent
+    assert "thinking" not in call
 
 
 def test_match_clamps_score():

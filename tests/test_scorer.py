@@ -113,9 +113,29 @@ def test_cap_does_not_count_prescore_rejections_against_budget():
     out = score_opportunities(
         [_opp("skip1"), _opp("match1"), _opp("match2")], PROFILE, scorer, TH, max_matches=2
     )
-    assert scorer.match_calls == ["match1", "match2"]  # both matches ran
+    # both matches ran (order is nondeterministic under concurrency)
+    assert set(scorer.match_calls) == {"match1", "match2"}
     assert out.deferred == 0  # nothing deferred; cap not exceeded
     assert len(out.processed) == 3
+
+
+def test_cap_matches_highest_prescore_first():
+    # Under the cap, the expensive match should go to the top-N by pre-score,
+    # not just the first N encountered.
+    table = {
+        "low-a": (0.55, 0.9, "x", True),
+        "high-a": (0.95, 0.9, "x", True),
+        "low-b": (0.60, 0.9, "x", True),
+        "high-b": (0.90, 0.9, "x", True),
+    }
+    scorer = FakeScorer(table)
+    order = [_opp("low-a"), _opp("high-a"), _opp("low-b"), _opp("high-b")]
+    out = score_opportunities(order, PROFILE, scorer, TH, max_matches=2)
+    # Only the two highest pre-scores get matched; the two low ones are deferred.
+    assert set(scorer.match_calls) == {"high-a", "high-b"}
+    assert out.deferred == 2
+    matched_titles = {s.opportunity.title for s in out.matched}
+    assert matched_titles == {"high-a", "high-b"}
 
 
 def test_no_cap_processes_everything():

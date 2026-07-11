@@ -179,10 +179,12 @@ class ClaudeClient:
     def match(self, profile_text: str, opp: Opportunity) -> tuple[float, str, bool]:
         """Careful Opus judgment; returns (score 0-1, reason, eligible)."""
         try:
+            # No adaptive thinking: this is a bounded score+eligibility judgment, and
+            # structured output keeps the response tight — thinking would add latency
+            # and cost for little gain. (Opus 4.8 accepts an omitted thinking param.)
             resp = self._client.messages.parse(
                 model=OPUS_MODEL,
                 max_tokens=1024,
-                thinking={"type": "adaptive"},
                 system=_profile_system(_MATCH_INSTRUCTIONS, profile_text),
                 messages=[{"role": "user", "content": _opp_to_text(opp)}],
                 output_format=_Match,
