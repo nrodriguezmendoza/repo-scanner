@@ -1,0 +1,71 @@
+name: Opportunity scan
+
+on:
+  schedule:
+    # Times are UTC and approximate (GitHub cron can drift; DST shifts local time).
+    # 13:00 UTC ≈ 8am US Central (CDT) / 7am (CST)
+    # 23:00 UTC ≈ 6pm US Central (CDT) / 5pm (CST)
+    - cron: "0 13 * * *"
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (don't send email or update state)"
+        type: boolean
+        default: false
+
+# Allow the workflow to commit the updated state/seen.json back to the repo.
+permissions:
+  contents: write
+
+# Never let two runs race the state commit.
+concurrency:
+  group: opportunity-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Run scanner
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          # Built-in token, used for the GitHub Search API (30 req/min authenticated).
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python -m gadget.main --dry-run
+          else
+            python -m gadget.main
+          fi
+
+      - name: Commit updated state
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          if [ -n "$(git status --porcelain state/seen.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state/seen.json
+            # [skip ci] prevents this commit from re-triggering any workflow.
+            git commit -m "Update seen.json [skip ci]"
+            git push
+          else
+            echo "No state changes to commit."
+          fi
