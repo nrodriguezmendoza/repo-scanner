@@ -1,1 +1,902 @@
-{}
+{
+  "0027b7c93881e26b9c0931616caeef0cb1e2287c7c9e374ac507d2d68d50d327": {
+    "first_seen": "2026-07-11",
+    "title": "Baird \u2014 Equity Research Analyst Intern \ud83d\udec2"
+  },
+  "0049f9f083aa442389d3e6a088b83e993ee052df6f70b9b1331b3f81d9d2bba4": {
+    "first_seen": "2026-07-11",
+    "title": "HackUMass XIV"
+  },
+  "035e0126858152a4747f7e0ce13788378122a6becb32f1b0eed1cde3ad27f92e": {
+    "first_seen": "2026-07-11",
+    "title": "Iowa \u2014 Iowa Tuition Grant"
+  },
+  "03b3a0ae6d7e4964f6a6b70f7535a66f67c9d9fda1b59f82385da574773299bc": {
+    "first_seen": "2026-07-11",
+    "title": "New Mexico Opportunity Scholarship"
+  },
+  "044066b0c439e24a429ef3e5b0f1365f53397299d4a5f70884d31941d8538cf7": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 George Washington University Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "04b17eb1248226f96af022cbbc126e0bfe5171804d686df7614225ce3d73b0b1": {
+    "first_seen": "2026-07-11",
+    "title": "Hack the North"
+  },
+  "05260cf38abf0742c3c377342b057a9c8db67e2f90cf7f1d23f09f36116e46b7": {
+    "first_seen": "2026-07-11",
+    "title": "Governor Guinn Millennium Scholarship"
+  },
+  "0548621a639e242e047eed6944bb0bdff57c155688d7e1d0c489ae211d4bffc1": {
+    "first_seen": "2026-07-11",
+    "title": "TOPS (Taylor Opportunity Program)"
+  },
+  "0614c685689edfeafe8ff2ca6a80a2461dc654702dfba7dc12b2f247cc747896": {
+    "first_seen": "2026-07-11",
+    "title": "RI Promise"
+  },
+  "08c9d765f0fb7e14b9514088c6ecc4fc821746d7ee5d71c99771d22ae102614f": {
+    "first_seen": "2026-07-11",
+    "title": "Kalshi \u2014 Support Ops Intern (Ops, Not SWE; No Class-Year Gate; $20\u201325/hr) \u2014 Deadline: Rolling"
+  },
+  "08faa0a6099a986cfa7af0d7bce8341b2345b77a4e3a05d8ccb8ab2c5d9715ba": {
+    "first_seen": "2026-07-11",
+    "title": "LiveRamp \u2014 Software Engineer Intern, Pixel Serving"
+  },
+  "0a311a30bdd539f3f6ffa98f1abccff201429931251a56031a73fef51eb31678": {
+    "first_seen": "2026-07-11",
+    "title": "Jane Street \u2014 INSIGHT \u2014 Deadline: Sign Up to Be Notified"
+  },
+  "0c190d5c751fbe6e424313c0f0a54736b75746c0db385a9895e5178da0c16034": {
+    "first_seen": "2026-07-11",
+    "title": "ChemiST Con Greece"
+  },
+  "0cdfe2f36908f86fecdfb68ba127f7406adb201c638d0d53a85299ecb311a947": {
+    "first_seen": "2026-07-11",
+    "title": "Stoke Space \u2014 Software Engineer Intern \ud83c\uddfa\ud83c\uddf8"
+  },
+  "0d03572bc3548c5e070d3d94f9157b475193cf7fb910445ab0e7b359bc03b6ab": {
+    "first_seen": "2026-07-11",
+    "title": "Tesla \u2014 AI Engineer Intern, Tesla AI (Fall 2026) \u2014 Open to All Enrolled; Advanced/Research-Grade Reqs \u2014 Deadline: Check site"
+  },
+  "0d087b7d14ba8653484b45873f6610f80690fbf041134a8346a5aaa74f9ddbb4": {
+    "first_seen": "2026-07-11",
+    "title": "SNMA Annual Medical Education Conference (AMEC)"
+  },
+  "0d0b67bf5acd3aecddfdde5e5b7e7014d8d3a86b5c4898c00a850fb7e312c743": {
+    "first_seen": "2026-07-11",
+    "title": "Google \u2014 Summer of Code"
+  },
+  "0d16bb5f2a8f84b8dd439abe951372b165d3f62728ad9b7a8647454a6f01c31f": {
+    "first_seen": "2026-07-11",
+    "title": "Carnegie Mellon University \u2014 CMU Quantum Summer Academy"
+  },
+  "0da425eb3c67dcbbb9339d1edd997efe8fe322175fca495be441a6f40932a146": {
+    "first_seen": "2026-07-11",
+    "title": "AI Fellowship"
+  },
+  "0e1ab0b78ec13ade374691d337bb6c182c48cccc04ec2b096cd890adbe124c5c": {
+    "first_seen": "2026-07-11",
+    "title": "APSA Annual Meeting"
+  },
+  "0e7cb064c2ed91094ef9a9b46558ab4b4dc9fe390a16b93d52dad34935265dcf": {
+    "first_seen": "2026-07-11",
+    "title": "Washington College Grant (WA Grant)"
+  },
+  "0e853e3dc8321648254c8e00616e3fbd258eab27c4cd750812428d09548a2938": {
+    "first_seen": "2026-07-11",
+    "title": "Atlanta Hawks \u2014 College Ambassador Program \u2014 Deadline: Check site"
+  },
+  "117554de146eabd9c5ae4a829276408024d67f4288d9e2b6dc4504af28fd2732": {
+    "first_seen": "2026-07-11",
+    "title": "Apex Hosting"
+  },
+  "11887a3a0fb2a526d842d319b40ec9e65f3871c4eae15b0ef573311a4df0a346": {
+    "first_seen": "2026-07-11",
+    "title": "Bank of America \u2014 Quantitative Data Analyst Summer Analyst"
+  },
+  "12d39b775bafc4427552472048a0b9174b7079affba609f50e68959330deb870": {
+    "first_seen": "2026-07-11",
+    "title": "Royal Caribbean \u2014 Early Career Immersion Program \u2014 Deadline: Check site"
+  },
+  "1397a775d9cac766465519354594fd199926ad280161eacaba2a879af14b48bf": {
+    "first_seen": "2026-07-11",
+    "title": "Posse Foundation \u2014 Posse Scholarship (Nomination-Based; Partner Cities)"
+  },
+  "165693ae36629ef1b3fb96082e3411f737770f90c9b56d81586a1dbbb8c3b448": {
+    "first_seen": "2026-07-11",
+    "title": "TechCrunch Disrupt 2026"
+  },
+  "1719c9bb40348edd9676fc534b4026f57e5e9000e0de2d3623de47d34c22b11c": {
+    "first_seen": "2026-07-11",
+    "title": "Arizona Promise Program"
+  },
+  "176b70165df3ef3d99136da2050f47ed212e031dc53003479c9514d8b8e86dd8": {
+    "first_seen": "2026-07-11",
+    "title": "Excelsior Scholarship"
+  },
+  "1885d2bb72fe7553d605c7f9743c99a6a51e0a7fc2bbc27600b3482443bc55f3": {
+    "first_seen": "2026-07-11",
+    "title": "UN Women \u2014 SIARP 2.0 Call for Proposals \u2014 Deadline: Check site"
+  },
+  "1963782002591dda18a8ec86fbd4c9a0fa66a8e9d83ce29dd07609631d105b44": {
+    "first_seen": "2026-07-11",
+    "title": "DTCC \u2014 Information Technology Intern (2027 Summer) \ud83d\udec2"
+  },
+  "1a09a0c774604909b6790756f1661e56fd9d030b36efad47f3442489d14a74d3": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 UT Austin Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "1c6f6f1f9480fbfaf0a5e66fe8e0422901bd48409f926fc98d14616765814f19": {
+    "first_seen": "2026-07-11",
+    "title": "Tower Research Capital \u2014 Quantitative Trader Intern"
+  },
+  "1eb94d6f664073a12ca711f4415e1645b283371ef0e0bf41a49e03b42f468b6e": {
+    "first_seen": "2026-07-11",
+    "title": "ASM \u2014 Software Engineering Intern (Spring 2027)"
+  },
+  "21bc580e1b461fdfe1571ebb7102f3cc77c9006d89aad1b4652c4ea3d0c494ba": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 Harvard Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "230d015b459c65538e731abcda1e92e8440df98f9bdadf02b82cd7b8766fde8d": {
+    "first_seen": "2026-07-11",
+    "title": "Michigan Achievement Scholarship"
+  },
+  "233782c1b0a0c14e6303cd77ac15719ec707a3776aaa4b3378d51ed7bd33ca98": {
+    "first_seen": "2026-07-11",
+    "title": "Rewriting the Code (RTC) \u2014 Membership Community \u2014 Deadline: Rolling"
+  },
+  "23ed2b639c60ac77bf36b150c93c009bd381f8d57da2ed69b2427ba1eb709120": {
+    "first_seen": "2026-07-11",
+    "title": "UNITAR \u2014 Empowering Youth and Women Programme 2026 (Fully Funded) \u2014 Deadline: Check site"
+  },
+  "2626c8d81ca58a6f9f33d2a0d373dea073369ca218d315622213529353b94da8": {
+    "first_seen": "2026-07-11",
+    "title": "Epic \u2014 Software Developer Intern"
+  },
+  "262c9dc3aabe0bf446da5a7aa2ea5ef7ba9fb3748e906006f172496bd72793d2": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 Boston University Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "264dd1f465a1a80e407e5fd441f0357fb136953d48b0abc3a71357d49a93ac0c": {
+    "first_seen": "2026-07-11",
+    "title": "Kentucky Educational Excellence Scholarship (KEES)"
+  },
+  "2a68fdec5a2892d44a96138a523feab0e618dc65f0791bcb6dc4a7e2c82e57fc": {
+    "first_seen": "2026-07-11",
+    "title": "Ayn Rand Institute \u2014 Fountainhead Essay Contest (Grades 11\u201312) \u2014 Deadline: Sep 13, 2026 (Anthem contest closed May 31, 2026)"
+  },
+  "2a998a9abb1139b0d5d90cbfefce73aaa0c0b81bf7e035969c457cf5ef8409b5": {
+    "first_seen": "2026-07-11",
+    "title": "Kudu Dynamics \u2014 Software Engineer Intern (3) \ud83c\uddfa\ud83c\uddf8"
+  },
+  "2b337ccf3ddd61d8c00a683e7d6d17ebc0dccb32502c6a1b01a5f303f411ab39": {
+    "first_seen": "2026-07-11",
+    "title": "Harvard \u2014 Harvard Africa College Conference 2026"
+  },
+  "2c4a3d4fabefb5dad20439a87133cb5557592da2ac29ba2b89370f83fe507b1b": {
+    "first_seen": "2026-07-11",
+    "title": "ACM Richard Tapia Celebration of Diversity in Computing"
+  },
+  "2c7763fd63060191f8590e3d6af46dfb6b582c47a7098733455baef7f83222bd": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 UCLA Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "2e0a65e611e485d908b60ed16b0d79494a94b3d49562d3c72b143896ef4b0336": {
+    "first_seen": "2026-07-11",
+    "title": "ACHE Educational Grants Program"
+  },
+  "2e0f8b12fe52e660d8f093dac5e01521adc9979e5c9eb7a0da1c4aa4894647fd": {
+    "first_seen": "2026-07-11",
+    "title": "APA Convention"
+  },
+  "2f271496c35fa586ba692858f0087f43370f7e939267788ed5b5e06085e3410c": {
+    "first_seen": "2026-07-11",
+    "title": "TEXAS Grant"
+  },
+  "3119d6c3738694f4a339320be0684316e5e6b623b8eda550f1df317ae1c9cf26": {
+    "first_seen": "2026-07-11",
+    "title": "Susquehanna \u2014 Operations Intern"
+  },
+  "318a06e814ce8b8feb30223b1137379f556fdefaca5f879f375f58d6c9a59f19": {
+    "first_seen": "2026-07-11",
+    "title": "Duck Brand \u2014 Stuck at Prom Scholarship (Ages 14+; HS/Home-School; Duct-Tape Prom Attire)"
+  },
+  "34a22031c97858df8d349f3dc998d8fd53996e0034eddaf75cfbe0462b65097d": {
+    "first_seen": "2026-07-11",
+    "title": "Cal Hacks"
+  },
+  "37c6fb6d025ac64e77fffad90d5e7770b052e684a6cc30bb502c7f5948cfb3dc": {
+    "first_seen": "2026-07-11",
+    "title": "HNBA Annual Convention"
+  },
+  "38339cfcf5667ce8c3d3c4c6147c459807517245511d386295d79aac8d3db3e0": {
+    "first_seen": "2026-07-11",
+    "title": "ND State Grant Program"
+  },
+  "3950875b317faf08a94011b573d83aa72c8989476ad2cb6b02ef4b956ed8e9b2": {
+    "first_seen": "2026-07-11",
+    "title": "ALPFA National Convention"
+  },
+  "39e8db07efb997f8eae561e10aa382115f60d78dc2b203c6ed5dc71b2603fc2e": {
+    "first_seen": "2026-07-11",
+    "title": "Stanford SURF (Engineering)"
+  },
+  "3ae9acc754bdc4bfc8e8b7c13a04f976542e7d9e17873c4f7d72e27359ab4142": {
+    "first_seen": "2026-07-11",
+    "title": "JPMorganChase \u2014 Markets Summer Analyst (Sales / Trading / Structuring / Digital Markets) \ud83d\udec2"
+  },
+  "3ee9d04fc946878f062fba11943e5c0b03e71a6152431732a8370169f8ee18cc": {
+    "first_seen": "2026-07-11",
+    "title": "ASA Annual Meeting"
+  },
+  "3f81a122bdea71f85ba4ef9867ec9aff62b9f0fceeefd51f2843c114215789a7": {
+    "first_seen": "2026-07-11",
+    "title": "Affinius Capital \u2014 Data Scientist Intern"
+  },
+  "4119287d66a8a04480eb8347527236a07a02543ac1535f22d5625d90feeacbb0": {
+    "first_seen": "2026-07-11",
+    "title": "Devpost \u2014 H0: Hack the Zero Stack with Vercel v0 and AWS Databases"
+  },
+  "43894233ff39b2d4a5c507cc10f38a31d5edee33ea4a59c040d51e818a32e949": {
+    "first_seen": "2026-07-11",
+    "title": "HackBeanpot"
+  },
+  "44d575a184d6e7e79281b54c330c28775a55b4de9fb08981ceb76eef1a68c610": {
+    "first_seen": "2026-07-11",
+    "title": "Princess Polly \u2014 College Ambassador \u2014 Deadline: Rolling"
+  },
+  "45615b7907efd185a07d6f0e0dbfe64fd6381c4fbff3179cc4fe372aeb3dd4a0": {
+    "first_seen": "2026-07-11",
+    "title": "Kudu Dynamics \u2014 Software Engineer Intern (1) \ud83c\uddfa\ud83c\uddf8"
+  },
+  "45d132d3031fd001032ae4436990c34f990ba538cf7efb4723a7ff9eeef8cb6e": {
+    "first_seen": "2026-07-11",
+    "title": "Google / Bold.org \u2014 Google Career Certificate Scholarship for Women in Tech \u2014 Deadline: Rolling (Confirm on Site)"
+  },
+  "475cb582923793e927bfe4242262772f42751aa3dd4314c2dcd7b235e2f1b62b": {
+    "first_seen": "2026-07-11",
+    "title": "D. E. Shaw \u2014 Software Developer Intern"
+  },
+  "4862cbfeee37d52279cab3c8f676ffa8a71750c2af53caed32aeccf8c34e7063": {
+    "first_seen": "2026-07-11",
+    "title": "Scale AI \u2014 AI Builder Intern (Open to All Undergrads; No Class-Year Gate) \u2014 Deadline: Rolling"
+  },
+  "489197c11071d3e699e318f0955d846f08bb1f23dcf17e8752d7d558b5a93c01": {
+    "first_seen": "2026-07-11",
+    "title": "QuestBridge \u2014 National College Match (HS Senior; Low-Income)"
+  },
+  "48a37e51e543f343ffdc344a63abb6233b017ff80986f8e51eaf3d25154d96ca": {
+    "first_seen": "2026-07-11",
+    "title": "The Home Depot \u2014 Interconnected Agentic Workflow Externship"
+  },
+  "49b35ade8fcd0448368186f99d8e6a15fea718f48cfd94e0121f2c639f251152": {
+    "first_seen": "2026-07-11",
+    "title": "Built By Girls \u2014 WAVE Mentorship \u2014 Deadline: Rolling"
+  },
+  "4afa34272acbf422b1c7b022a5fa533366c4b6a9cc386030655c330621bcb1ee": {
+    "first_seen": "2026-07-11",
+    "title": "DevRelCon New York"
+  },
+  "4b11391f0946300676419cf6628321cd52ca545ab7e5cea349175c0c4c5383a0": {
+    "first_seen": "2026-07-11",
+    "title": "SBUHacks"
+  },
+  "4d5e2106e813937e18eeb9060c5c635452570a2ad77639800bf5f317a37a3b51": {
+    "first_seen": "2026-07-11",
+    "title": "National Merit Scholarship Corporation \u2014 National Merit Scholarship (PSAT/NMSQT Junior Year)"
+  },
+  "4d99fed0f125fea6b7a70a4794fb83fd57ebc49c7bfde3f35a1ccb1bffcbcb8e": {
+    "first_seen": "2026-07-11",
+    "title": "Uber \u2014 Uber One Lead Ambassador (Fall '26) \u2014 Deadline: Check site"
+  },
+  "4e0b2447ad8c7e15ac3f7a02b2b4cd7f620779597dbc9891a6ff99e2c3e91b69": {
+    "first_seen": "2026-07-11",
+    "title": "NSBE Annual Convention"
+  },
+  "500b07713dfcfa317808f50f8fc486e166937393887b432ff80f93fee575357f": {
+    "first_seen": "2026-07-11",
+    "title": "NSN (National Sales Network) \u2014 2026 NSN Student Sales & Marketing Conference \u2014 Deadline: Rolling (Event: Sep 12\u201314, 2026)"
+  },
+  "50e3b9b1ac6d12b38123cf86072747f92d0963fae542ee816fe6b0eb4c14c7ce": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 USC Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "5160bde306942be5d13c3a72dcab8b5c4899a8941cf92d03abee6d6e0127799c": {
+    "first_seen": "2026-07-11",
+    "title": "AWIEF \u2014 Pitch n Grow 2026 \u2014 Deadline: Check site"
+  },
+  "523dd61e6c73e84e74347037a3dd916c275a865b84acf45a030103cac109ba3f": {
+    "first_seen": "2026-07-11",
+    "title": "Middle Class Scholarship"
+  },
+  "539f01431e0fb6e82c2e0aa871b3957309be3735a5d943299f95ecab233915d2": {
+    "first_seen": "2026-07-11",
+    "title": "Google \u2014 Google Student Influencer Program (2026) \u2014 Deadline: Check site"
+  },
+  "53e4d39dbfc15d70adb2ec28208b8d007c45b6bb4f0a23b307a4b159543185c6": {
+    "first_seen": "2026-07-11",
+    "title": "Susquehanna \u2014 Macro Analyst Intern \ud83d\udec2"
+  },
+  "54a9c4640843c23322643bb5367ce2145ca722b6f8e57da5d40a662f6685dc15": {
+    "first_seen": "2026-07-11",
+    "title": "Tennessee HOPE Scholarship"
+  },
+  "54bc00677ac836d521eaef94620735c455832c9bba3fd6144602816ca0f92433": {
+    "first_seen": "2026-07-11",
+    "title": "Patsy Takemoto Mink Education Foundation \u2014 Education Support Award (2026\u201327) \u2014 Deadline: Check site"
+  },
+  "54c4cea38eecd55a5ca691a06f2c340e369ed1847725aeb0fe90e7742e5a69a5": {
+    "first_seen": "2026-07-11",
+    "title": "Amazon \u2014 Operations Finance Rotational Program Intern \ud83d\udec2"
+  },
+  "54df1a454aec5bee6ebe27851942d2da0dacfee37c698c0109b9e1c9003f79e6": {
+    "first_seen": "2026-07-11",
+    "title": "CMU Data Science for Social Good"
+  },
+  "56d1b064f20fe483be2565e210b3e92eb10eb7b7a59c6e3ba39f9b5a22e64e02": {
+    "first_seen": "2026-07-11",
+    "title": "DC Tuition Assistance Grant (DCTAG)"
+  },
+  "58b32eaf0d9c43ebc82ecccbb5c5db989ffca19b8359e2129aa5bedbaf0d66b5": {
+    "first_seen": "2026-07-11",
+    "title": "Prospanica Conference"
+  },
+  "5933f1a16b3df364d41e6c54743071c8bca74c49215953eddeaffa80090668a0": {
+    "first_seen": "2026-07-11",
+    "title": "Trata \u2014 Research Scientist Intern"
+  },
+  "5d5d2bd443ecc8de74237bd9dfa80dc033d3d7527ce45fcea93498b281ffad70": {
+    "first_seen": "2026-07-11",
+    "title": "Monetary Award Program (MAP) Grant"
+  },
+  "5dcf840572c8185842a9997eb066c0325d56a90f07544a3f6fd2d8652ce72c80": {
+    "first_seen": "2026-07-11",
+    "title": "IMC Trading \u2014 Quantitative Trader Intern"
+  },
+  "5e08c32055a2b2c0e657f42b8c646245f96be476a38615d3b462027f4a7ea6e5": {
+    "first_seen": "2026-07-11",
+    "title": "LIFE Scholarship"
+  },
+  "5eb6edbae18ee623e6c03180e1c63cbf7f0cbbcec5f592a8bdcf88ba7911cd5e": {
+    "first_seen": "2026-07-11",
+    "title": "Susquehanna \u2014 Quantitative Strategy Developer Intern"
+  },
+  "5ee32604580123abe994a55b053f3a6dd960b46d663461b2d2b03b1cc53dcf54": {
+    "first_seen": "2026-07-11",
+    "title": "WomenHack \u2014 Women in Tech Career Fair \u2014 Deadline: Varies per event"
+  },
+  "5f3f2e6df572cb16dbd6f62db482e941ce046a22c458bfabc8fc8c0b1691d12b": {
+    "first_seen": "2026-07-11",
+    "title": "AMSA Annual Convention"
+  },
+  "5fe4ccf8649c7c749a26f7acca8bbf8560b60f370b641b0be9486187f1c56ce1": {
+    "first_seen": "2026-07-11",
+    "title": "Hawaii Promise Scholarship"
+  },
+  "5ff90f86d216266002162cd1ef84c46e949e4c476bd6a99042b2f3cd9076ce79": {
+    "first_seen": "2026-07-11",
+    "title": "MIT HackMIT 2026"
+  },
+  "608e1a1d68e96ff00d77825a61f08c4fe84a9347186bf50a37863a6ba161fa09": {
+    "first_seen": "2026-07-11",
+    "title": "Blue Origin \u2014 Avionics Software Intern (Spring 2027) \ud83c\uddfa\ud83c\uddf8"
+  },
+  "6105d17333cd31acc9d3b795a9b45e0f7f5126315567dd4de24111029249facc": {
+    "first_seen": "2026-07-11",
+    "title": "Shell Hacks"
+  },
+  "6232908780c00fd5d2ebcbf75fada995472e3b7dc86afeb6baabb42cbcc4ffa0": {
+    "first_seen": "2026-07-11",
+    "title": "WE-EMPOWER \u2014 WE-EMPOWER II Grant 2026 \u2014 Deadline: Check site"
+  },
+  "63f94c54ae42b1156d7fae28d99a01cc422897cf2e88fdcee974747c8882885b": {
+    "first_seen": "2026-07-11",
+    "title": "Hack RPI"
+  },
+  "67e77f72aa7aef11c9a11402950ab6a8a271ad123737aba3dc19d18e237e35e0": {
+    "first_seen": "2026-07-11",
+    "title": "IPAM UCLA Research"
+  },
+  "688f176bc5d28b7d4ae81fb1b6188fbfe1cfcb6dc075cffaa962b2b1d2a90388": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 Campus Content Creator (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "68df39a48eb98fecd0bc7547eadc8dff0ff4243e07bf20aae5c58ed181d32a76": {
+    "first_seen": "2026-07-11",
+    "title": "D. E. Shaw \u2014 Quantitative Analyst Intern"
+  },
+  "6921ce2d9583b5828931a3dde5534f5cb91c1ed419d914fb871fb78b3e84ae83": {
+    "first_seen": "2026-07-11",
+    "title": "Next NC Scholarship (formerly NC Education Lottery)"
+  },
+  "69e5cb7d351ed5b7ab4725e6e59523841bc3e34dc3384b1eba8d76dafa1a88ac": {
+    "first_seen": "2026-07-11",
+    "title": "AnitaB.org \u2014 Grace Hopper Celebration 2026 \u2014 Oct 27\u201330, 2026"
+  },
+  "6a1f056a522e0a41182307521a89f8506ef83d544a69b4a89c9bbc28a5404e17": {
+    "first_seen": "2026-07-11",
+    "title": "OLIPOP \u2014 College Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "6c0889fd3c8fe54a2c0c8601a2764234dc0c1cf4a1e5b1891d93ab81527630dc": {
+    "first_seen": "2026-07-11",
+    "title": "Steel Hacks"
+  },
+  "6cf0bc045cc0fae452bb288b17b6cccd96beef51dd6fb5d2c2a5c10402bb6448": {
+    "first_seen": "2026-07-11",
+    "title": "Two Sigma \u2014 AI Research Scientist Intern (MS / PhD)"
+  },
+  "6d67de0090ec8fb9bd49d3c0b575fa0664dd1d936c4d20cb24a7f1cdb1601aa8": {
+    "first_seen": "2026-07-11",
+    "title": "National Black MBA Association Conference"
+  },
+  "6e44b3614b704fb7f0e2ef2d080f600837e12c96593962957c637b7e1137b427": {
+    "first_seen": "2026-07-11",
+    "title": "Flow Traders \u2014 Quantitative Trading Intern"
+  },
+  "6e9f080ad2c71049029917654786217b060584b958fb2044e19f867c96c43a8c": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 Florida State Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "6f11ac98d5c01ed2c5df0241c78c43e25da7d372b5d5c416cda03fe0cd11509b": {
+    "first_seen": "2026-07-11",
+    "title": "AnitaB.org \u2014 Membership \u2014 Deadline: Rolling"
+  },
+  "70913564d02dd697f84252ea931b6ca8d85986cc657ceabe11333e5cc1431468": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 University of Notre Dame Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "738f533e271bed5260f63073dd39628972e69f963efcb910b8386afdef07700a": {
+    "first_seen": "2026-07-11",
+    "title": "South Dakota Opportunity Scholarship"
+  },
+  "7450a3e2c6b5eae6e437188d01c740376ac070a4a1f87c06819c97d74daac8f0": {
+    "first_seen": "2026-07-11",
+    "title": "ByteDance \u2014 Student Researcher, Multimodal Interaction & World Model (Seed)"
+  },
+  "773c5a5ed04a9c87b8454adff98f0afaa0c6b0f6039ce9374847bf7d5d045abd": {
+    "first_seen": "2026-07-11",
+    "title": "Blue Origin \u2014 Software Developer Intern (Spring 2027) \ud83c\uddfa\ud83c\uddf8"
+  },
+  "786848a09ccd81418a1e6be4b9b7768dde26d51d77c0a26ca4599ca93eb68ae0": {
+    "first_seen": "2026-07-11",
+    "title": "Minnesota State Grant"
+  },
+  "7880e783546e60ff8a1e4ffb50d4c2a894d1def7b8e89fbd3bbef917e5b6e202": {
+    "first_seen": "2026-07-11",
+    "title": "Girl Hacks"
+  },
+  "791bb6552a84f322f26f07d93fd8139c2c03b6b9c4c13e4d820a59623e3b11e7": {
+    "first_seen": "2026-07-11",
+    "title": "Voloridge Investment Management \u2014 Quantitative Research Intern"
+  },
+  "7956b1662498d440f21b4a3e10478a6e1b24c913a32df2a1f250f57f906c3eb3": {
+    "first_seen": "2026-07-11",
+    "title": "Dedalus Labs Systems Engineer Intern, Summer 2027"
+  },
+  "7bc051f4b7f3f3861893717f98e7205c6c271fc069b0427d2d4222dad13690e3": {
+    "first_seen": "2026-07-11",
+    "title": "SC Conference (Supercomputing)"
+  },
+  "7bf54ac598fbd7cf1acbf076a75154e3d9643cd02daecf55dfefa8a8cb51fa1f": {
+    "first_seen": "2026-07-11",
+    "title": "Citi \u2014 Markets Quantitative Analysis Summer Analyst"
+  },
+  "7c9cb57391156e5f05128a8964945afa4ce2b2d7f59505048e1a161f5cde8393": {
+    "first_seen": "2026-07-11",
+    "title": "Gates Foundation \u2014 The Gates Scholarship (Low-Income Minority HS Seniors)"
+  },
+  "832d2a47d25ee7b095dc4f9f5582fbd0414862a0b53099b384a4eb4540a21021": {
+    "first_seen": "2026-07-11",
+    "title": "AAAS Annual Meeting"
+  },
+  "833b78488896bbf57cc1cbb84b18ffda717e6109423a02f3fb12e4158ce4387f": {
+    "first_seen": "2026-07-11",
+    "title": "Anduril \u2014 Software Engineer Intern (apps reviewed from Aug 2026) \ud83c\uddfa\ud83c\uddf8"
+  },
+  "837018494f95741fbd9d1b387ce8948275019c86ad74d7671ee66e7f8e4413af": {
+    "first_seen": "2026-07-11",
+    "title": "UNCF \u2014 UNCF General Scholarship (African American / Hispanic / Native American; 2.5+ GPA) \u2014 Deadline: Rolling (2026-27 cycle, typical March 31)"
+  },
+  "8595fc52692f5369f1187ceffdadfd039ab72cf894901c6b0781da1ab2bd2896": {
+    "first_seen": "2026-07-11",
+    "title": "Wisconsin Higher Education Grant (WHEG)"
+  },
+  "87707272d6af85d37366d3e88f9760627ba37ef26bcaa445fd5e170e7d41ba00": {
+    "first_seen": "2026-07-11",
+    "title": "Regeneron / Society for Science \u2014 Regeneron Science Talent Search (HS Senior STEM Research)"
+  },
+  "8821d322cba3ba32f37e78f35e048638b25cd68836e55ad5dc88b6229d474da6": {
+    "first_seen": "2026-07-11",
+    "title": "Virginia Tuition Assistance Grant (VTAG)"
+  },
+  "891df564bb39b8221f188d2001264ad83b1553cae8ddc44a63c0f8fd5c7b691f": {
+    "first_seen": "2026-07-11",
+    "title": "Society of Women Engineers (SWE) \u2014 WE26 Annual Conference \u2014 Nov 5\u20137, 2026"
+  },
+  "8c86c5f893510a977c60c312c8ac51ba99f269221ff9e629dc9336eb6bfa0f70": {
+    "first_seen": "2026-07-11",
+    "title": "CS Girlies Annual Hackathon - Technology For Wellness"
+  },
+  "8dbcea0b573ceaa351e1a95aa342a53a8cc607e779327795488149b6a9a9d30f": {
+    "first_seen": "2026-07-11",
+    "title": "ACLU \u2014 Fall 2026 Undergraduate Intern, Tech & Analytics (All Undergrads; Vue/PHP) \u2014 Deadline: Check site"
+  },
+  "8dfd98a228187d9ab4c38ae36963783e99a599c49b7765a6e1c0f0b9f9ae11c9": {
+    "first_seen": "2026-07-11",
+    "title": "Oregon Opportunity Grant"
+  },
+  "8e5f1df8dd51a44c8e2b6c687a5ec259261eb726d73f325374623d44df2485ee": {
+    "first_seen": "2026-07-11",
+    "title": "Naive \u2014 Software Engineer Intern \ud83c\uddfa\ud83c\uddf8"
+  },
+  "8fc4a314f962ce65d0bfb23153b91927390b08f88d1ee8c2bb338bf9bcfcb42a": {
+    "first_seen": "2026-07-11",
+    "title": "Colorado Opportunity Scholarship Initiative (COSI)"
+  },
+  "911063f9cca38348720475a5ea9a4624260e0d4f4f764f75f4e3b69a57991a54": {
+    "first_seen": "2026-07-11",
+    "title": "NBLSA National Convention"
+  },
+  "929d2b56fc36f7f897d86aacdbe5e42f35127b670e5474fb41a5e4181bff357c": {
+    "first_seen": "2026-07-11",
+    "title": "UNBOUND (formerly INBOUND)"
+  },
+  "92e559bb933ca3cf4982a1ab341772a59451fd832470de3600db0bd4d2c13a6b": {
+    "first_seen": "2026-07-11",
+    "title": "Society of Women Engineers - WE26"
+  },
+  "94f9207cb4835db7eaa7a4829cba68c6a524d83e2db988d270d975f9c7b38d34": {
+    "first_seen": "2026-07-11",
+    "title": "WomensNet \u2014 WomensNet Grants 2026 \u2014 Deadline: Check site"
+  },
+  "95f8a44249b19dc6b254a04b1994ace97bf1bd1a8bd5757e1b5deb589f9e4383": {
+    "first_seen": "2026-07-11",
+    "title": "Monster Energy \u2014 College Ambassador Team (CAT) \u2014 Deadline: Check site"
+  },
+  "9960c692ca2b05f9b33db45a2c9acf4b22ebde01fdeaace8860be8229ecc7d41": {
+    "first_seen": "2026-07-11",
+    "title": "IMC Trading \u2014 Machine Learning Research Intern"
+  },
+  "99d86f13775d9cfcd6653ffc7df4a55e0e7b800f8e3a6775b6773a50bc0ff216": {
+    "first_seen": "2026-07-11",
+    "title": "Media Foundation for West Africa \u2014 Investigative Journalism Mentorship Programme 2026 (Fully Funded) \u2014 Deadline: Check site"
+  },
+  "99e21f49adcd64495fced21c1952bf23221c4a435bfd0f2b45096aefe6f709d4": {
+    "first_seen": "2026-07-11",
+    "title": "AGU Annual Meeting"
+  },
+  "9c4fdeb32339917a91fed0af5ffda9fae455786de1622471a73312a770e3bf45": {
+    "first_seen": "2026-07-11",
+    "title": "Podium \u2014 Software Engineering Intern"
+  },
+  "9c5b3367dbf599f346e8e6bb48d91b6fa42e17c190454a564236ba19599552ae": {
+    "first_seen": "2026-07-11",
+    "title": "Red Bull \u2014 Student Marketeer \u2014 Deadline: Rolling"
+  },
+  "9db4907ee3f676d188fa425e65e8b47c214b67196c2b9cd959c6915cd1fffdc6": {
+    "first_seen": "2026-07-11",
+    "title": "FORWARD \u2014 Young Women's Advisory Council (YWAC) 2026 \u2014 Deadline: Check site"
+  },
+  "9f0aa35448b94c120b207a650289d8f43ea27c1b8d9d6cadefa981259fecb154": {
+    "first_seen": "2026-07-11",
+    "title": "John and Abigail Adams Scholarship"
+  },
+  "a15fd7e2c96fe4a4d3c0038f6cc4266bbb161f9bf287e7199bd870ccc058eb8d": {
+    "first_seen": "2026-07-11",
+    "title": "Oklahoma's Promise"
+  },
+  "a1625643d374037796472d46a970862572775ee5ad6345c890eca539d856ef0b": {
+    "first_seen": "2026-07-11",
+    "title": "Two Sigma \u2014 Quantitative Researcher Intern"
+  },
+  "a2829adc8bdc469942d8fd5f7f3e4fd28e69daa36bfd46f5c29feb564d8abcc7": {
+    "first_seen": "2026-07-11",
+    "title": "ABRCMS"
+  },
+  "a3036a2ea360ed68228decc8b16d1f8e4a3d5fe3c98873b05b38cac652c2196f": {
+    "first_seen": "2026-07-11",
+    "title": "HOPE Scholarship & Zell Miller"
+  },
+  "a3153e71a7127e1487ceed54f7cb0ae0e4102f22ad713e8066f517d80ffb34d5": {
+    "first_seen": "2026-07-11",
+    "title": "Delta Air Lines \u2014 Reservations Co-op (Spring 2027, data analytics / process improvement)"
+  },
+  "a3be3c6ab9512d0ccac0d21d11761358f01e396ff727a9b399af02310596c1ca": {
+    "first_seen": "2026-07-11",
+    "title": "LufCo \u2014 Summer Intern (CS / Software / Engineering) \ud83c\uddfa\ud83c\uddf8"
+  },
+  "a3cfb0cf162e71d8aea0e5684e630b4155f548fe895c19c07e485588f21fcca6": {
+    "first_seen": "2026-07-11",
+    "title": "Vermont Incentive Grant"
+  },
+  "a57bdf10b07c0b8cccaa86a3743be07128ff3fbdeebb570fde2c9670423abc90": {
+    "first_seen": "2026-07-11",
+    "title": "StepStone Group \u2014 Private Equity Infrastructure & Real Assets Summer Analyst \ud83d\udec2"
+  },
+  "a5ddde5cca95b239076b22b839fb497d40ad39c30c8a1cd03010ae233e8aae88": {
+    "first_seen": "2026-07-11",
+    "title": "APPAM Fall Research Conference"
+  },
+  "a67d28c39c288b4fdcced542d9b7cea0e0e78ff46cdfd87c886a0add341d58d0": {
+    "first_seen": "2026-07-11",
+    "title": "Mississippi Tuition Assistance Grant (MTAG)"
+  },
+  "a932bebf303cc732a6c85cb73deb5e40ba0193a0136b50f6679100be1ecd62a1": {
+    "first_seen": "2026-07-11",
+    "title": "KubeCon + CloudNativeCon NA"
+  },
+  "aa584e03d4186e0e5b43fca1941619100eedf78765abaf3fec1743b49342c2ad": {
+    "first_seen": "2026-07-11",
+    "title": "Hathaway Scholarship"
+  },
+  "ac038836f2fd79eb9d997b3ee8badb7c8e95262cd74f540b847160cdd02058f3": {
+    "first_seen": "2026-07-11",
+    "title": "PennApps"
+  },
+  "ac40ca64a69f5071f214c8b445dc4a2b0f41a9e86a34fa745ef968c26d5d92c8": {
+    "first_seen": "2026-07-11",
+    "title": "Voloridge Investment Management \u2014 Quantitative Developer Intern"
+  },
+  "aca74f8770f71bc5883eba6f59fa8d0a90a4a5514e3f7038bf4667f49e31db93": {
+    "first_seen": "2026-07-11",
+    "title": "Apple \u2014 Software Undergrad Engineering Internships (Fall / Winter / Spring / Summer 2027) \u2014 Deadline: Rolling"
+  },
+  "af7b878888deeebcba6ed1c2139719191debfb271e071a2d19e91e52ca51f711": {
+    "first_seen": "2026-07-11",
+    "title": "Design Nation Conference"
+  },
+  "b25b20a07f785152d20ff323dcab8a7ae30b592724468e4ac8bddc1ca88afa4e": {
+    "first_seen": "2026-07-11",
+    "title": "American Indian College Fund Scholarship"
+  },
+  "b4f10dd3b57d5d5cac66b09081aef92b4d6d1326dc89300615aa57c4a9f83b0c": {
+    "first_seen": "2026-07-11",
+    "title": "DubHacks - UW"
+  },
+  "b6977e4d3ef9f224c77869ce0523117e6e05744205b5ce71a0bb142f71f6c29d": {
+    "first_seen": "2026-07-11",
+    "title": "Salesforce \u2014 Software Engineer Intern (Futureforce)"
+  },
+  "b862eeb5c9e13fdf4b0de15a5602e0628a488be5364d3fb3fc351af941c573d4": {
+    "first_seen": "2026-07-11",
+    "title": "WomenTech Global Conference"
+  },
+  "bd4376e50e6cd938d57a3ddfd86c16c69a247d8b07c3b4f91fd09bdfe70fde95": {
+    "first_seen": "2026-07-11",
+    "title": "Smith-Kettlewell Eye Research Institute Fourth Annual Summer Research Institute"
+  },
+  "be1edb6919645becaa4fe5202d86760c6c5395e2a46548dc72138510a7a5ca33": {
+    "first_seen": "2026-07-11",
+    "title": "Susquehanna \u2014 Quantitative Systematic Trading Intern (Master's)"
+  },
+  "be3ff78ec1866e66dce0300cb7bb261cd783ac8524c827591f339e6e0896df10": {
+    "first_seen": "2026-07-11",
+    "title": "IWMF \u2014 Kari Howard Fund for Narrative Journalism 2026 \u2014 Deadline: Check site"
+  },
+  "c062765180acc638332ad4bf4fd8ed76838faf9b2c1a36829355855acb3d214b": {
+    "first_seen": "2026-07-11",
+    "title": "Circleback \u2014 Software Engineering Intern (Summer 2027) \ud83d\udec2"
+  },
+  "c0b33ea54dcb437d2d5ba83885c7e320a61d33ec83acc0bdaa6e290ad4f81494": {
+    "first_seen": "2026-07-11",
+    "title": "Nebraska Opportunity Grant"
+  },
+  "c2a5d202c2a8f21f08e852cfd4c3365628481ff46fbe4fced8683326b39a46d4": {
+    "first_seen": "2026-07-11",
+    "title": "Aquatic Capital \u2014 Software Engineer Intern"
+  },
+  "c31f56311abfc7df4cec3ad9db76e199a9c7980e0073f005718ff00cbe29fc0d": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 University of Minnesota Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "c47237fc6776303214e874821b82decae8633a18d6469350a3237364580bbc13": {
+    "first_seen": "2026-07-11",
+    "title": "Feminist Opportunities Now \u2014 FON Funding 2026 \u2014 Deadline: Check site"
+  },
+  "c50a8792e2308fa76cba8435b0dc1cf9851e8af0d2c84127839a73dfded106a1": {
+    "first_seen": "2026-07-11",
+    "title": "Solar Turbines (Caterpillar) \u2014 Gas Compressor Data Analyst Intern \ud83d\udec2"
+  },
+  "c5665ecbc4291db149320cf6c109a0d9102aae1f66a1d6035901ae37086141c0": {
+    "first_seen": "2026-07-11",
+    "title": "Google \u2014 Google Student Ambassador (California Only)"
+  },
+  "c577bb5b4318f6e2c45e82af79a94d41ca731d1fb623df6899c86d334f059415": {
+    "first_seen": "2026-07-11",
+    "title": "Pearson \u2014 Pearson Campus Ambassador \u2014 Deadline: Rolling"
+  },
+  "c694762fc118ef121125f9b4cc3474e7cf8200158286085bfa264a5915bdfc15": {
+    "first_seen": "2026-07-11",
+    "title": "Open Mainframe Mentorship"
+  },
+  "c6994ddf8ebd1a3a9dcf03048fc4b8851f6c7deddab11134cfa4eddccf1fa782": {
+    "first_seen": "2026-07-11",
+    "title": "WUSTL McKelvey Intl Research Internship"
+  },
+  "c924cfff285755b5d8e562b415839a320fa0540a05519ba1ab7d17d187550b9d": {
+    "first_seen": "2026-07-11",
+    "title": "Wipfli \u2014 ERP Tech Consulting Intern"
+  },
+  "c9aee27a42ced00aea1a03a04db77d463a4267aabe2c094b6e752099271c142d": {
+    "first_seen": "2026-07-11",
+    "title": "Palantir Summer 27 Internships"
+  },
+  "ca94ae245a2d761fa02ffba54d7f5783ae52962410bcc7700b435a451cf5153c": {
+    "first_seen": "2026-07-11",
+    "title": "Access Missouri Financial Assistance Program"
+  },
+  "cd801a08aa84d07e30a18bc1843674759f479641de1bcd29231306dd0de0e446": {
+    "first_seen": "2026-07-11",
+    "title": "Tower Research Capital \u2014 Quantitative Developer Intern"
+  },
+  "cdd753de89e61bfd8d4b9bb301495a19174d4983b43a4b2274e7068ac81662de": {
+    "first_seen": "2026-07-11",
+    "title": "Virginia Guaranteed Assistance Program (VGAP) + Commonwealth Award"
+  },
+  "d056bc77f4a56b39b31d516d86db03560ff7ccf5517ece89f01071876a0383fd": {
+    "first_seen": "2026-07-11",
+    "title": "Lesbians Who Tech \u2014 LWT Summit 2026 Scholarship \u2014 Deadline: Rolling"
+  },
+  "d12f0ac8f0eb231f02989b4306a21889a827b4818e50b04adc6829128cf50b9e": {
+    "first_seen": "2026-07-11",
+    "title": "ACS Spring National Meeting"
+  },
+  "d1fccf98dbcbb7fedb0e646e45d37d720bfe073505f37ca8c7324b427f6a063b": {
+    "first_seen": "2026-07-11",
+    "title": "Alaska Performance Scholarship (APS)"
+  },
+  "d25466145b3f253371a984f6e390a1bbc6e515f23d1d2d02a4f8b1cf417bf304": {
+    "first_seen": "2026-07-11",
+    "title": "NJ Tuition Aid Grant (TAG)"
+  },
+  "d282412b50a7243beeb94d2abec7db887120047623bd31eea3b21455e7fbdb6e": {
+    "first_seen": "2026-07-11",
+    "title": "AI Engineer World's Fair"
+  },
+  "d2d72586870497341c50c4a70338fe8c57fb568b0a789fda93e78775fe4559ee": {
+    "first_seen": "2026-07-11",
+    "title": "Virtu Financial \u2014 Quant Research Intern (Undergrad)"
+  },
+  "d336aae45f274c9c875e0c2b37029473b962f0c7623b3cd59b2f2e8c6234511a": {
+    "first_seen": "2026-07-11",
+    "title": "21st Century Scholars"
+  },
+  "db99958e1f7befe8643dbec913e2cceeb353f7e5dcdd6e123e63467026acb639": {
+    "first_seen": "2026-07-11",
+    "title": "ElevenLabs \u2014 ElevenLabs Ambassador Program \u2014 Deadline: Rolling"
+  },
+  "dc143ad17c85c295950b89b22e19242072acb5f987d8704c6e1cc384b1be0d29": {
+    "first_seen": "2026-07-11",
+    "title": "SoFi \u2014 SoFi Sophomore Externship 2026 \u2014 Deadline: Check site (Event: Aug 2026)"
+  },
+  "dd0cd6edc8825ccd24628fb9dc177b12f7bab79f3151761b60f9173a4365db3e": {
+    "first_seen": "2026-07-11",
+    "title": "IMC Trading \u2014 Hardware Engineer Intern"
+  },
+  "df484eb4994798fc112409f8e71ef4aa3c6ab1ef6d9281d1de3e1e5842a64e0d": {
+    "first_seen": "2026-07-11",
+    "title": "Apple \u2014 Software Undergrad Engineering Internship"
+  },
+  "e1bd0d58bd0e5a5d282b3d9318e237f81afbcb3d1121af345bf51e92afd34bd9": {
+    "first_seen": "2026-07-11",
+    "title": "Big Red Hacks"
+  },
+  "e2e8e7b0dcc7d351f1b73c1e394ef4bba58f868669b743db8bffebe9aff010ae": {
+    "first_seen": "2026-07-11",
+    "title": "Governor's Scholarship Program"
+  },
+  "e398d6327dca4dd8300dd3e08232896ab824366ee5bf837498959d34056fc68a": {
+    "first_seen": "2026-07-11",
+    "title": "Bitcamp"
+  },
+  "e3e61e2e7d2f75366138cd6c56a98064872ac7229a9e3c065cd7bc46f00f55d4": {
+    "first_seen": "2026-07-11",
+    "title": "Cargill \u2014 Operations Management Intern"
+  },
+  "e4701a5382b28837640203bdea36d3ab8819e96755f56f54a3c90502559f1711": {
+    "first_seen": "2026-07-11",
+    "title": "Learner \u2014 Women in STEM Scholarship \u2014 Deadline: Oct 19, 2026"
+  },
+  "e7dd66a7ed64d0038ee26bffd0782513029881404b74da1b46253af5da0d69fe": {
+    "first_seen": "2026-07-11",
+    "title": "Women-Led Business Grant \u2014 Women-Led Business Grant 2026 \u2014 Deadline: Check site"
+  },
+  "e90881ce49290e22f73641b862b9f566dc78fd66892175b8334416b2f904bdbf": {
+    "first_seen": "2026-07-11",
+    "title": "Lavender Law (National LGBTQ+ Bar)"
+  },
+  "e90d6734a44fbf4392b0ec5366ef54562b29cb69701f68f4535d819b6022f772": {
+    "first_seen": "2026-07-11",
+    "title": "NeurIPS"
+  },
+  "ea0ff2c13d043f25a7ee0272a20bee102b7508a7a0aaa75fe876141917b7068d": {
+    "first_seen": "2026-07-11",
+    "title": "State of Maine Grant"
+  },
+  "eaa7acdca3e7e171c40fc3cd80159783ac38d018caa57ff3cf4c6b628d757109": {
+    "first_seen": "2026-07-11",
+    "title": "Women & Hi Tech \u2014 Leading Light Awards Scholarships"
+  },
+  "eac8ee42b2beb28bce7871cef9ab35be36c97403e3411de632626bdd11bdbfe4": {
+    "first_seen": "2026-07-11",
+    "title": "Arrowstreet Capital \u2014 Quantitative Researcher Intern"
+  },
+  "edbe16ed6ca2fa2d5e7fc1224ab945de3e102a41c92a33a2b7b967afc79c49da": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 Southern Methodist University Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "edc0ce0e8be33206c15bd756d8be5ae7e8f0529f003bf6d63fc3dc63ea38397f": {
+    "first_seen": "2026-07-11",
+    "title": "Oomi \u2014 Campus Brand Ambassador \u2014 Deadline: Check site"
+  },
+  "efb0cd9ae8ede1b91a156cdc9e0c66e89980324f7c5ebd9a8d3466eb646f334c": {
+    "first_seen": "2026-07-11",
+    "title": "Bright Futures Scholarship Program"
+  },
+  "f02254a184436ad772c8b63564c173e4cfdb265a9b48e8fdc8d4b299a9984449": {
+    "first_seen": "2026-07-11",
+    "title": "Jane Street \u2014 WiSE - Women in Science & Engineering \u2014 Deadline: Rolling (Sign Up to Be Notified)"
+  },
+  "f0d3e330d83bf11616371fff5344cdd6f70b64d2bba20ca375f31e108170089e": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 University of Maryland Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  },
+  "f209979dcedf40a1ef21b20f077accbf7f0b86ca73c2f30640fd01d142355391": {
+    "first_seen": "2026-07-11",
+    "title": "Tesla \u2014 Distributed Systems SWE Intern, Energy (Fall 2026) \u2014 Any Enrolled Student incl. Freshmen/Sophomores \u2014 Deadline: Check site"
+  },
+  "f29e1dfb4f8c48597dc97090d8999612cfe2f0cb8bc75df38b569002adac3b54": {
+    "first_seen": "2026-07-11",
+    "title": "Dominion Energy \u2014 CESC 2026 \u2014 Careers in Energy Student Conference"
+  },
+  "f3b2425d29734ccdd005db1cb2bba337e185657a857c71b236c8c910653600f8": {
+    "first_seen": "2026-07-11",
+    "title": "Optiver \u2014 Software Engineer Intern (Austin)"
+  },
+  "f4a2d6c8eb6efb97b37e652c8df4a979347f50732723580e6a97e43be2c0b40e": {
+    "first_seen": "2026-07-11",
+    "title": "The Rithm Project \u2014 Rithm Fellow \u2014 Deadline: Jul 15, 2026"
+  },
+  "f50e5265601ffdb568f9871b34b6b5404f2fdb78519285aa620ff37983480b28": {
+    "first_seen": "2026-07-11",
+    "title": "Coca-Cola Scholars Foundation \u2014 Coca-Cola Scholars Program (HS Senior; 3.0+ GPA)"
+  },
+  "f6d99d3de1aab74a2931199f67d3a054cd897384ed4557255d304cc5c48b0a35": {
+    "first_seen": "2026-07-11",
+    "title": "Optiver \u2014 Software Engineer Intern (Chicago)"
+  },
+  "f7987b9c0003fe5da8dba420687ada6a001bd992d787de8bcf70ce92b5fe5865": {
+    "first_seen": "2026-07-11",
+    "title": "USC ICT Summer Research"
+  },
+  "f7cc264e76bbf5aa1182b0d462bfe0b630f79c8876075754233b426b75d22715": {
+    "first_seen": "2026-07-11",
+    "title": "Kudu Dynamics \u2014 Software Engineer Intern (2) \ud83c\uddfa\ud83c\uddf8"
+  },
+  "f83254c43b9f705e8f60fa980056e5a420560c852a7fdecccb44b14f7b933ad3": {
+    "first_seen": "2026-07-11",
+    "title": "APHA Annual Meeting & Expo"
+  },
+  "fa99d857cd1ce37057a2cf76fd54f2a3bfddba304bd75aff657ad51ee96d9065": {
+    "first_seen": "2026-07-11",
+    "title": "IBM Quantum Developer Conference"
+  },
+  "fd671b2d56cfe8885aae2925e8b5acad4eefe4edb1b98a067788325faaf96049": {
+    "first_seen": "2026-07-11",
+    "title": "NSNA Annual Convention"
+  },
+  "fd74b4ddb6cfc720dcfe559c30d022db97122df7a882627919ea01a4c090aaad": {
+    "first_seen": "2026-07-11",
+    "title": "SoFi \u2014 SoFi Sophomore Externship 2026"
+  },
+  "fe067db2064ab4801d15604a14161a3abfed3d23766a9d2b8fa7f376e97c1876": {
+    "first_seen": "2026-07-11",
+    "title": "Bright Flight Scholarship"
+  },
+  "fe5a20ae90761a3b41ed31cd1b440c9af99a4a0c99a13f10d9d4b65cd02431da": {
+    "first_seen": "2026-07-11",
+    "title": "CAVA \u2014 University of Wisconsin\u2013Madison Campus Brand Ambassador (Fall 2026) \u2014 Deadline: Check site"
+  }
+}
